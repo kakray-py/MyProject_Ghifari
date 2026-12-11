@@ -1,1 +1,1 @@
-Belajar git ignorecls
+Belajar git ignore
